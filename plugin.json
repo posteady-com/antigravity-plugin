@@ -1,0 +1,34 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "posteady",
+  "displayName": "Posteady",
+  "version": "1.0.0",
+  "description": "Draft, schedule, publish, and analyze social media posts across Threads, Instagram, X, LinkedIn, TikTok, YouTube, and Facebook.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my connected Posteady accounts and upcoming scheduled posts",
+    "Turn our latest changes into platform-tailored posts and schedule them for tomorrow",
+    "Summarize my post performance from the past 7 days and suggest when to post next"
+  ],
+  "author": {
+    "name": "Truewood Labs",
+    "url": "https://www.posteady.com"
+  },
+  "homepage": "https://www.posteady.com/docs/en/mcp/antigravity",
+  "repository": "https://github.com/posteady-com/antigravity-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "social-media",
+    "scheduling",
+    "publishing",
+    "analytics",
+    "threads",
+    "instagram",
+    "x",
+    "linkedin",
+    "tiktok",
+    "youtube",
+    "facebook",
+    "carousel"
+  ]
+}
