@@ -16,6 +16,7 @@ description: >-
 2. **Prepare platform-appropriate content**
    - When the user wants persona-matched copy across multiple channels from one source, check `list_personas` and use `create_channel_texts` (note: uses credits).
    - If the user asks to check spelling or grammar before posting, call `check_spelling` (note: uses credits).
+   - If the user wants music on a TikTok video, call `list_tiktok_commercial_music` with the TikTok `accountId` and let the user pick a track (each has a `previewUrl`). Pass its `songClipId`, `title`, `artist`, and `durationSec` as `video.commercialMusic`. It isn't available with `mode: "inbox"`.
    - If the user only wants copy ideas, return the text in the chat. Call `save_draft` only when the user asks to save it in Posteady: it writes to the workspace's Drafts list and counts toward monthly API/MCP usage.
 
 3. **Choose the time**
