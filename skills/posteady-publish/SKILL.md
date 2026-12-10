@@ -23,7 +23,7 @@ description: >-
    - `get_best_posting_times` needs analytics access (Creator plan or above). Call it only to suggest a time. If it returns `PLAN_REQUIRED`, skip it and ask the user for a time.
 
 4. **Confirm before writing externally**
-   - Before calling `publish_post`, `schedule_post`, `schedule_posts`, or `create_recurring_series`, present a concise summary showing:
+   - Before calling `publish_post`, `schedule_post`, `schedule_posts`, `create_recurring_series`, or `create_event_reminders`, present a concise summary showing:
      - Target workspace, account(s), and platform(s)
      - Exact post text (and attached media IDs, if any)
      - Publish mode (immediate, or the scheduled date and time with timezone)
