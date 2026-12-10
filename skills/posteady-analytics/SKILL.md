@@ -25,6 +25,7 @@ description: >-
 4. **Recommend posting times separately**
    - Call `get_best_posting_times` when recommending future posting slots. It takes no date range: it uses the account's longer posting history and leaves out the newest posts whose metrics are still growing.
    - Present its result as a recommendation from posting history, separate from the summary of the analyzed window.
+   - When the user asks which posts to reuse or remake, call `list_repurpose_suggestions`. It returns posts that got at least 3× their typical views, each with the format to remake it in (`carousel` or `reels`). Call `update_repurpose_suggestion` only after the user remakes a post or asks to hide a suggestion. If it returns `PLAN_REQUIRED`, skip it.
 
 5. **Present actionable takeaways**
    - Group findings by account/platform with concrete numbers (top performers, engagement trends, follower delta).
