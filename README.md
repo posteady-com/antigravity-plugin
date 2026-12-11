@@ -27,7 +27,7 @@ You can revoke access anytime from Posteady **Settings → AI agent connections*
 ### Remote MCP Server (`posteady`)
 
 - **Publishing & Scheduling**: Publish immediately, schedule single or batch posts, use posting-schedule slots (`next_free_slot`), create recurring series, save drafts, and manage auto-reposts.
-- **Multi-Channel Content**: Adapt a single source into persona-matched posts for each channel, generate carousels and post-style images, check spelling, and upload media.
+- **Multi-Channel Content**: Adapt a single source into persona-matched posts for each channel, generate carousels and post-style images, check spelling and ad claims, and upload media.
 - **Analytics & Insights**: Inspect post metrics, account follower growth, and best posting times by hour.
 - **Engagement & Approvals**: Read and reply to comments, mentions, and DMs; manage saved replies; review and approve scheduled posts; and generate client review or account-connect links.
 
